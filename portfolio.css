@@ -13,7 +13,7 @@
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     grid-gap: 1rem;
-    padding: 2rem;
+    padding: 1.5rem;
 }
 
 .box img {
@@ -28,4 +28,18 @@
 
 .cogumi img {
     width: 20vw;
+}
+
+@media screen and (max-width: 600px) {
+    .box img {
+        width: 40vw;
+    }
+
+    .cogumi img {}
+
+    .box {
+        padding: 0.5rem;
+        grid-gap: 0.4rem;
+    }
+
 }

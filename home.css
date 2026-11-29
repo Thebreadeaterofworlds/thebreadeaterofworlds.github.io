@@ -29,11 +29,10 @@
     margin: auto;
     overflow: hidden;
     text-align: center;
-}
-
-.Info {
     font-size: 2rem;
 }
+
+
 
 
 
@@ -97,4 +96,50 @@
 
 .talent3:hover {
     height: 13vh;
+}
+
+@media screen and (max-width: 600px) {
+    .Info {
+        height: 20vh;
+        width: 50vw;
+        font-size: 1.1rem;
+    }
+
+
+    .talents h2 {
+        font-size: 20px;
+
+    }
+
+    .talents p {
+        font-size: 15px;
+    }
+
+
+    .talent1 {
+        height: 4vh;
+        width: 22vw;
+    }
+
+    .talent1:hover {
+        height: 27vh;
+    }
+
+    .talent2 {
+        height: 4vh;
+        width: 22vw;
+    }
+
+    .talent2:hover {
+        height: 26vh;
+    }
+
+    .talent3 {
+        height: 4vh;
+        width: 22vw;
+    }
+
+    .talent3:hover {
+        height: 16vh;
+    }
 }
