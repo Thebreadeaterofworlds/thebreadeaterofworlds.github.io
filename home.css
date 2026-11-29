@@ -98,11 +98,61 @@
     height: 13vh;
 }
 
-@media screen and (max-width: 600px) {
+
+
+@media screen and (max-width: 1024px) {
     .Info {
         height: 20vh;
         width: 50vw;
         font-size: 1.1rem;
+    }
+
+
+    .talents h2 {
+        font-size: 30px;
+
+    }
+
+    .talents p {
+        font-size: 20px;
+    }
+
+
+    .talent1 {
+        height: 4vh;
+        width: 22vw;
+    }
+
+    .talent1:hover {
+        height: 30vh;
+    }
+
+    .talent2 {
+        height: 4vh;
+        width: 22vw;
+    }
+
+    .talent2:hover {
+        height: 29vh;
+    }
+
+    .talent3 {
+        height: 4vh;
+        width: 22vw;
+    }
+
+    .talent3:hover {
+        height: 17vh;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .Info {
+        height: 20vh;
+        width: 90vw;
+        font-size: 1.1rem;
+
     }
 
 
