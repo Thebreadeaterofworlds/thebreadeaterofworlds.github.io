@@ -5,3 +5,32 @@
     grid-template-columns: minmax(0, 1fr);
     background-color: var(--color5);
 }
+
+.title {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-top: 3rem;
+
+}
+
+
+.contactInfo {
+    background-color: rgb(235, 235, 235);
+    height: 30vh;
+    width: 35vw;
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgb(190, 185, 183);
+
+}
+
+.contactText {
+    font-size: 1.5rem;
+    margin-top: 3rem;
+}
+
+.contactText p {
+    margin-left: 3rem;
+    margin-right: 3rem;
+}
