@@ -105,11 +105,16 @@
         height: 20vh;
         width: 50vw;
         font-size: 1.1rem;
+
     }
 
+    .talents {
+        display: grid;
+        grid-template-rows: auto auto auto;
+    }
 
     .talents h2 {
-        font-size: 30px;
+        font-size: 20px;
 
     }
 
@@ -149,7 +154,7 @@
 
 @media screen and (max-width: 600px) {
     .Info {
-        height: 20vh;
+        height: 30vh;
         width: 90vw;
         font-size: 1.1rem;
 
@@ -172,7 +177,8 @@
     }
 
     .talent1:hover {
-        height: 27vh;
+        height: 28vh;
+        width: 48vw;
     }
 
     .talent2 {
@@ -182,6 +188,7 @@
 
     .talent2:hover {
         height: 26vh;
+        width: 48vw;
     }
 
     .talent3 {
@@ -191,5 +198,6 @@
 
     .talent3:hover {
         height: 16vh;
+        width: 48vw;
     }
 }
