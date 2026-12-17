@@ -60,34 +60,8 @@
     margin-bottom: 20px;
 }
 
-.talent1 {
-    box-shadow: 10px 10px 10px rgb(190, 185, 183);
-    background-color: var(--color3);
-    color: var(--color4);
-    width: 20vw;
-    min-height: 22vh;
-    height: fit-content;
-    border-radius: 20px;
-    padding: 10px;
-
-}
-
-
-
-.talent2 {
-    box-shadow: 10px 10px 10px rgb(190, 185, 183);
-    background-color: var(--color3);
-    color: var(--color4);
-    width: 20vw;
-    min-height: 22vh;
-    height: fit-content;
-    border-radius: 20px;
-    padding: 10px;
-
-
-}
-
-
+.talent1,
+.talent2,
 .talent3 {
     box-shadow: 10px 10px 10px rgb(190, 185, 183);
     background-color: var(--color3);
@@ -97,6 +71,5 @@
     height: fit-content;
     border-radius: 20px;
     padding: 10px;
-
 
 }

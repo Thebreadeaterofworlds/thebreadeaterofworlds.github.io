@@ -28,9 +28,18 @@
 .aboutText {
     font-size: 1.5rem;
     margin-top: 3rem;
+    text-align: center;
+    margin: 5px;
 }
 
 .aboutText p {
+    margin-left: 3rem;
+    margin-right: 3rem;
+
+}
+
+
+.aboutText h3 {
     margin-left: 3rem;
     margin-right: 3rem;
 }
