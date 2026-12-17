@@ -1,7 +1,7 @@
 .site {
     min-height: 100dvh;
     display: grid;
-    grid-template-rows: auto auto auto 1fr 1fr auto;
+    grid-template-rows: auto 1fr 1fr auto;
     grid-template-columns: minmax(0, 1fr);
     background-color: var(--color5);
 }
@@ -12,9 +12,8 @@
     height: 200px;
     border-radius: 50%;
     overflow: hidden;
-    display: block;
     margin: auto;
-    margin-top: 1vh;
+    margin-top: 15vh;
 }
 
 .circular_image img {
